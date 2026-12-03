@@ -202,7 +202,7 @@ else
     # Build the public WQS mock SDK (libwqs_store.so + shared_client.h): an in-process stand-in
     # for the WQS SharedClient SDK that lets the WQS plugin be built and tested without a WQS
     # cluster. Pinned for reproducibility; the legacy KVCache mock is not needed.
-    WQS_MOCK_REF="3dc51f00e4c2f359fbd3752fc8cd785b95f1a1e3"
+    WQS_MOCK_REF="9c7b464a8e2c0ba9f333846cb57b578cad9294b8"
     ( \
       cd "${BUILD_TMP}" && \
       wget -q --tries=3 "https://github.com/expontech/wqs_mock/archive/${WQS_MOCK_REF}.tar.gz" \
